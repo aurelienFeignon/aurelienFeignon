@@ -2,53 +2,94 @@
 
 # Hi, I'm Aurélien Feignon
 
-Full Stack Developer based in Tours, France. I build real-time, event-driven systems, from React
-interfaces to distributed backends, ML pipelines and LLM agents.
+**Software Engineer — Full Stack & Applied AI**<br>
+📍 Tours, France
 
-## What I'm working on
+I build software for complex business processes. My work spans data modeling, distributed systems,
+asynchronous processing and user interfaces.
 
-**Augure** *(personal project since 2025, private repository)*: a real-time predictive platform.
-TypeScript/Python monorepo, 48 containerized services and ~30 RabbitMQ workers, an ML pipeline
-(TensorFlow/Keras, XGBoost, NVIDIA Triton inference) and an agentic AI assistant with 27 tools on a
-multi-provider LLM layer (Anthropic, OpenAI, Ollama), traced with Arize Phoenix. Architecture
-decisions are documented as RFCs and ADRs.
+Since 2021, I've worked on life cycle assessment and eco-design software. My personal projects
+explore machine learning, distributed systems and how to integrate AI into business applications.
 
-**Askor** *(since 2021)*: Full Stack Developer on a life-cycle assessment (LCA) and eco-design
-software. React Flow and Zustand on the front end, a Symfony API Platform REST API, an asynchronous
-calculation engine (Symfony Messenger + a Python microservice), real-time updates with Mercure and
-Highcharts visualizations.
+[Portfolio](https://aurelienfeignon.com/en) · [Projects](https://aurelienfeignon.com/en/projects) · [LinkedIn](https://www.linkedin.com/in/aurelien-feignon/) · [Contact](mailto:aurelien.feignon@gmail.com)
 
-## Featured projects
+## Professional experience
 
-- **[debian-host-audit](https://github.com/aurelienFeignon/debian-host-audit)**: read-only security
-  audit of Debian 13 hosts in one container (Lynis, docker-bench-security, Trivy and custom checks),
-  merged into one report built for humans and AI agents. Signed images with SBOM on GHCR.
-  *Python · Docker · GitHub Actions*
-- **[hephaistos3d](https://github.com/aurelienFeignon/hephaistos3d)**: self-hosted web app that turns
-  a 2D image into a 3D object (Gaussian Splatting) on your own NVIDIA GPU, with a job queue and real
-  progress tracking. *In development.* *Python · FastAPI · PyTorch · Next.js · Three.js · Docker*
-- **[bonsai-server](https://github.com/aurelienFeignon/bonsai-server)**: configurable,
-  OpenAI-compatible LLM server for NVIDIA GPUs, with verified, resumable model downloads.
-  *llama.cpp · CUDA · Docker · Python*
-- **[rpsls-websocket](https://github.com/aurelienFeignon/rpsls-websocket)**: real-time two-player
-  Rock Paper Scissors Lizard Spock with private rooms; the server is the source of truth and the
-  protocol is shared across the monorepo. *React · Zustand · Node.js · Socket.IO*
-- **Dedale** *(private, early stage)*: patent exploration engine with multi-source ingestion, hybrid
-  lexical + vector search and answers grounded in the corpus.
-  *TypeScript · Python · PostgreSQL · RabbitMQ · BGE-M3 · Next.js*
+### ASKOR · EVEA Conseil
 
-## Tech stack
+*Full Stack Developer · Since October 2021*
 
-| | |
+I work on ASKOR, a SaaS platform for life cycle assessment (LCA) and eco-design with more than
+1,000 users.
+
+I was the lead developer for two modules.
+
+- **Process** — A visual editor for modeling industrial processes, managing dependencies and
+  detecting cycles, integrated with ASKOR's calculation engine.
+- **Questionnaire** — Dynamic forms with conditional logic, validation, configurable scoring and
+  questionnaire versioning.
+
+I also contribute to architectural changes, framework upgrades and production maintenance.
+
+*React · TypeScript · Zustand · React Flow · PHP · Symfony · API Platform · MySQL · Mercure*
+
+[Read the ASKOR case studies →](https://aurelienfeignon.com/en/experiences/askor)
+
+## Personal projects and applied AI
+
+### Augure — Distributed systems and machine learning
+
+*Since 2025 · Personal project · Private repository*
+
+I'm the sole developer of Augure, a platform I design, build and operate to test hypotheses
+against financial time series.
+
+- Event-driven architecture with **48 containerized services** and around **30 RabbitMQ workers**.
+- Machine learning pipeline for training, GPU inference and backtesting.
+- AI assistant with **27 tools** that enforce each user's permissions and the application's
+  business rules.
+- Integration with multiple LLM providers, execution tracing and observability.
+- Architecture decisions documented in RFCs and ADRs.
+
+*TypeScript · Python · RabbitMQ · PostgreSQL · TimescaleDB · TensorFlow · XGBoost · NVIDIA Triton · Docker*
+
+[Explore Augure →](https://aurelienfeignon.com/en/projects/augure)
+
+### Dedale — Hybrid search and RAG
+
+*Since 2026 · Personal project · Private repository*
+
+I built a patent search engine that combines lexical and vector search to generate answers
+readers can verify against the original documents.
+
+The pipeline ingests and indexes patents, retrieves relevant passages and generates answers
+with citations.
+
+*TypeScript · Python · PostgreSQL · RabbitMQ · BGE-M3 · Next.js*
+
+[Explore Dedale →](https://aurelienfeignon.com/en/projects/dedale)
+
+## Open source projects
+
+| Project | Description |
+|---|---|
+| [debian-host-audit](https://github.com/aurelienFeignon/debian-host-audit) | Read-only security audit for Debian 13 hosts with a consolidated report for people and AI agents. |
+| [hephaistos3d](https://github.com/aurelienFeignon/hephaistos3d) | Self-hosted app that turns images into 3D objects on an NVIDIA GPU. |
+| [bonsai-server](https://github.com/aurelienFeignon/bonsai-server) | OpenAI-compatible LLM inference server built on llama.cpp and CUDA. |
+| [rpsls-websocket](https://github.com/aurelienFeignon/rpsls-websocket) | Real-time multiplayer game with an authoritative server and a shared protocol. |
+
+## Technologies
+
+| Area | Technologies |
 |---|---|
 | **Languages** | TypeScript, JavaScript, Python, PHP, SQL, Bash |
-| **Backend** | Node.js, Express, Symfony, API Platform, Symfony Messenger, FastAPI, Prisma, REST, Socket.IO, Mercure, RabbitMQ |
-| **Data & ML** | PostgreSQL, TimescaleDB, Redis, TensorFlow/Keras, XGBoost, PyTorch, NVIDIA Triton |
-| **AI & agents** | Tool-calling agents, Anthropic, OpenAI, Ollama, llama.cpp, Arize Phoenix, hybrid search |
-| **Frontend** | React, Next.js, Zustand, React Flow, Highcharts, Three.js, Vite |
-| **Infra** | Docker, Docker Compose, Traefik, GitHub Actions, Prometheus, Grafana |
+| **Backend & architecture** | Node.js, Symfony, API Platform, FastAPI, RabbitMQ, Redis, microservices |
+| **AI & ML** | RAG, AI agents, tool calling, TensorFlow, XGBoost, PyTorch, NVIDIA Triton |
+| **LLMs & inference** | Anthropic, OpenAI, Ollama, llama.cpp, Arize Phoenix |
+| **Data** | PostgreSQL, TimescaleDB, MySQL, Prisma |
+| **Frontend** | React, Next.js, Zustand, React Flow, Highcharts, Three.js |
+| **Infrastructure** | Docker, Traefik, GitHub Actions, Prometheus, Grafana |
 
-## Contact
+## Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/aurelien-feignon/) ·
-[aurelien.feignon@gmail.com](mailto:aurelien.feignon@gmail.com)
+[Portfolio](https://aurelienfeignon.com/en) · [LinkedIn](https://www.linkedin.com/in/aurelien-feignon/) · [Email](mailto:aurelien.feignon@gmail.com)
